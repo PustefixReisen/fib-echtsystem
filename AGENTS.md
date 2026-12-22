@@ -4,7 +4,7 @@
 
 | Version | Stand | Verantwortlich |
 |---|---|---|
-| 1.2 | 31.10.2026 | Josef Walter – erstellt mit KI-Unterstützung |
+| 1.3 | 22.12.2026 | Josef Walter – erstellt mit KI-Unterstützung |
 
 ## 1. Geltung zentraler Regeln
 
@@ -55,10 +55,16 @@ Primärentscheidung: [ADR-011](docs/decisions/ADR-011-Shared-Apps-Schema-Isolati
 - Die Testdaten-Eigenschaft hebt die Freigabegrenze nicht auf: Migrationen, Deployments, Feature-Aktivierung, gemeinsame Konfiguration/Secrets, Auth und Memorix benötigen die ausdrücklich vereinbarte Freigabe. Der Auftrag #357 bereitet diese Schritte vor und führt sie nicht aus.
 - Historische Empfehlungen für separate persönliche Umgebungen sind mit der Primärentscheidung abzugleichen und bei Widerspruch zu berichtigen.
 
+
+## Dauerhafte Betriebsdokumentation
+
+Der projektübergreifende pustivo-Standard [Dauerhafte Betriebsdokumentation](https://github.com/PustefixReisen/pustivo/blob/main/docs/governance/Dokumentationsstandard.md#dauerhafte-betriebsdokumentation) gilt hier verbindlich für alle Beiträge und KI-Werkzeuge. Dauerhafte Betriebsverfahren und temporäre Projektinformationen werden an den jeweils vorgesehenen Stellen gepflegt.
+
 ## Änderungshistorie
 
 | Version | Datum | Änderung |
 |---|---|---|
+| 1.3 | 22.12.2026 | Verbindlichen Rückverweis auf die zentrale Trennung der Betriebsdokumentation ergänzt. |
 | 1.2 | 31.10.2026 | Shared-Apps/fib als reguläre Entwicklungs-/Nutzerabnahmeumgebung, isolierte Automatiktests und gezielte Datenbereinigung verbindlich verankert. |
 | 1.1 | 31.10.2026 | Zentralen Standard zur KI-Auftragsautonomie, Gesamtabnahme und Erprobung für FIB verankert. |
 | 1.0 | 29.09.2026 | Projektspezifische Arbeitsregeln und Verweis auf zentrale Governance angelegt. |
