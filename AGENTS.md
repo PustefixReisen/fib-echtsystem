@@ -4,7 +4,7 @@
 
 | Version | Stand | Verantwortlich |
 |---|---|---|
-| 1.3 | 22.12.2026 | Josef Walter – erstellt mit KI-Unterstützung |
+| 1.4 | 22.12.2026 | Josef Walter – erstellt mit KI-Unterstützung |
 
 ## 1. Geltung zentraler Regeln
 
@@ -60,10 +60,15 @@ Primärentscheidung: [ADR-011](docs/decisions/ADR-011-Shared-Apps-Schema-Isolati
 
 Der projektübergreifende pustivo-Standard [Dauerhafte Betriebsdokumentation](https://github.com/PustefixReisen/pustivo/blob/main/docs/governance/Dokumentationsstandard.md#dauerhafte-betriebsdokumentation) gilt hier verbindlich für alle Beiträge und KI-Werkzeuge. Dauerhafte Betriebsverfahren und temporäre Projektinformationen werden an den jeweils vorgesehenen Stellen gepflegt.
 
+## Plattformanforderungen
+
+Bei Gründung, Änderungen und Betrieb übergeordnete Anforderungen erkennen und im zuständigen pustivo-Issue dokumentieren. Betroffene app-spezifische Arbeiten bei Bedarf beidseitig verknüpfen. Der [pustivo-App-Integrationsstandard](https://github.com/PustefixReisen/pustivo/blob/main/docs/app-integrationsstandard.md#plattformanforderungen-melden-und-app-zugänge-pflegen) regelt Meldepflicht und Pflege fachlicher Admin-Einstiege verbindlich für alle Beiträge und KI-Werkzeuge.
+
 ## Änderungshistorie
 
 | Version | Datum | Änderung |
 |---|---|---|
+| 1.4 | 22.12.2026 | Meldepflicht für Plattformanforderungen und Pflege der Admin-Einstiege verankert. |
 | 1.3 | 22.12.2026 | Verbindlichen Rückverweis auf die zentrale Trennung der Betriebsdokumentation ergänzt. |
 | 1.2 | 31.10.2026 | Shared-Apps/fib als reguläre Entwicklungs-/Nutzerabnahmeumgebung, isolierte Automatiktests und gezielte Datenbereinigung verbindlich verankert. |
 | 1.1 | 31.10.2026 | Zentralen Standard zur KI-Auftragsautonomie, Gesamtabnahme und Erprobung für FIB verankert. |
